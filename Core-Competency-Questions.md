@@ -77,3 +77,40 @@ Questions for each core competency
 7. Provide an example of a time when you have had to make a difficult decision under pressure and then defend and justify it.  Was it the right decision?   
 8. Give an example of when you had to support a business initiative with which you didn’t necessarily agree.  How did you handle it?  (Manager) 
 9. Tell me about a time when you pushed back against a decision that negatively impacted your team.  What was the issue and how did it turn out? (Manager) 
+
+**JFDI.** Commit, then act. We empower people and teams by providing context, autonomy, and responsibility. Great contributors own problems and execute. Great managers get work done by setting context, not by control.
+
+<table style="width:100%">
+<tr>
+	<th><b>As a people manager do you…</th>
+	<th>As an individual contributor do you…</b></th>
+	</tr>
+	<tr>
+	<td>
+	<ul>
+<li> Makes sound, timely decisions and remove barriers for direct reports? </li>
+<li>Quickly identify how work should be done and communicated to team?</li>
+<li>Make timely, sound decisions for the business even when all info you want to have isn’t available?</li>
+<li>Empower your employees or become a bottleneck?</li>
+<li>Remove barriers to help your team act on new ideas immediately?</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Quickly identify if you need more info before taking action request that info and move forward?</li> 
+<li>Be ready, willing and able to roll up sleeves and assist with customer facing tasks when needed?</li>
+<li>Ask for help when needed in a timely manner?</li>
+<li>Respond promptly to requests for information?</li> 
+<li>Follow up and deliver as promised?</li> 
+<li>Make sure you create an “action item list” (identify owner and target dates)?</li></td>
+</tr>
+</table>
+
+1. Give me an example of a calculated risk that you have taken where speed was critical.  What was the situation and how did you handle it?  What steps did you take to mitigate the risk?  What was the outcome?  
+2. Describe a situation where you made an important business decision without consulting your manager.   What was the situation and how did it turn out? 
+3. Tell me about a time when you had to analyze facts quickly, define key issues, and respond immediately to a situation. What was the outcome? 
+4. Tell me about a time when you have worked against tight deadlines and didn't have the time to consider all options before making a decision.  How much time did you have?  What approach did you take?   
+5. Give an example of when you had to make an important decision and had to decide between moving forward or gathering more information.   What did you do?  What information is necessary for you to have before acting? 
+6. Tell me about a time where you felt your team was not moving to action quickly enough.  What did you do?  (Manager) 
+7. Tell me about a time when you were able to remove a serious roadblock/barrier preventing your team from making progress?  How were you able to remove the barrier?  What was the outcome? (Manager)   
+ 
