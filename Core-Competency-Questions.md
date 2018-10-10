@@ -212,3 +212,36 @@ Questions for each core competency
 5. Tell me about a time you had significant, unanticipated obstacles to overcome in achieving a key goal.  Were you eventually successful?  
 6. How do you ensure you are focusing on the right deliverables when you have several competing priorities?  Tell me about a time when you did not effectively manage your projects and something fell through the cracks.  (Manager) 
 7. Give an example of a mission or goal you didn’t think was achievable.  What was it and how did you help your team try to achieve it.  Were you successful in the end? (Manager) 
+
+**Personal growth/hiring and developing.** Work so that there is no distinction between building, working, and learning. Work the hours that respect the opportunity in front of you. You get out what you put in. We raise the performance bar with every hire and promotion.  We recognize exceptional talent, and willingly move them throughout the organization.  We develop leaders and take seriously their role in coaching others. 
+
+<table style="width:100%">
+<tr>
+	<th>**As a people manager do you…</th>
+	<th>As an individual contributor do you…**</th>
+</tr>
+<tr>
+	<td><lu><li>Take the interviewing process seriously by understanding the job and focusing on hiring people who we can learn from and who will raise the high performance bar?</li> </td>
+</tr>
+<tr>
+	<td>
+	<li>dentify the right job description and candidate profile to attract the best candidates and to raise the performance bar?</li>
+	<li>Do whatever it takes by being relentless and creative to hire the best candidates?</li>
+	<li>Make it a priority to coach and teach employees; provide regular feedback?</li>
+	<li>Recognize and act upon poor performance and hiring mistakes quickly?</li>
+	<li>Help employees drive their own development and learning by regularly discussing career goals, strengths and areas for development; identifying development activities and moves for all employees?</li> </td>
+	<td> <lu>
+	<li>Drive your own development and learning by actively discussing career goals, strengths and areas for development and pursuing activities that support your growth?</li>
+	<li>Invest in the growth of others by taking ownership to mentor and guide them when you have expertise in a particular area?</li>
+	</td>
+	</tr>
+</table>
+
+
+1. Give me an example of one of the best hires of your career. How did this person progress through their career?  What did you identify during the hiring process that drove his or her success?  
+2. Tell me how you help your team members develop their careers.  Can you give me two to three examples of specific people in whom invested and how you helped them develop their careers including one who wasn’t already well-positioned to succeed but you saw potential and chose to invest? 
+3. Give me an example of a time you have provided feedback to develop and leverage the strengths of someone on your team.  Were you able to positively impact that person’s performance?  What were your most effective methods?    
+4. Tell me about your hiring process when you are hiring key positions such as direct reports. Where do you go for talent?  What resources do you employ?  What are the steps in the process?  What traits do you seek that will tell you the candidate will be successful on the team apart from the obvious hard skills? (probe on how they assess specific things in an interview, such as integrity, who does the references? Do they do them?  How do they use them?)  (Manager) 
+5. Tell me about someone that you hired that you thought was better than you in a number of areas.  How did you add value to that person?  (Manager) 
+6. Tell me about a time when you had a low performing individual on your team.  How did you deliver feedback to this person?  Did their performance improve or did they leave the organization?  (Manager) 
+7. Give me an example of someone who was promoted one or two levels up in the organization – not just because they were a star who would naturally rise, but due to your development/coaching efforts. (Manager)
