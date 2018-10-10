@@ -114,3 +114,65 @@ Questions for each core competency
 6. Tell me about a time where you felt your team was not moving to action quickly enough.  What did you do?  (Manager) 
 7. Tell me about a time when you were able to remove a serious roadblock/barrier preventing your team from making progress?  How were you able to remove the barrier?  What was the outcome? (Manager)   
  
+**Highly aligned, loosely coupled.** Align teams around goals, establish accountability, and move quickly with autonomy. We scale through teams that work independently with clearly defined interfaces and trust.
+
+<table style+"width:100%">
+<tr>
+	<th><b>As a people manager do you…</th>
+	<th>As an individual contributor do you…</b></th>
+</tr>
+<td>
+<lu>
+<li>Create a vision for your team that aligns with the customer experience?</li>
+</i>Foster an environment of autonomy where an employee prioritize and make decisions?</li>
+<li>Think about the impact of your decisions on other teams, sites and the customer over time?</li>
+<li>Coach and mentor your team to understand the big picture, how their role supports the overall objectives of Mapbox, and how it ties to others?</li>
+</td>
+<td>
+<li>Ask questions?</li>
+<li>Consider future outcomes (scalable, long-term value, etc.)?</li>
+<li>Give feedback – coach and develop others (peers, associates, manager)?</li>
+<li>Speak up in meetings – question, challenge respectfully?</li>
+<li>Understand your role and relationship with other roles?</li>
+<li>Understand the impact of your work on others?</li>
+<li>Partner with peers across the network?</li>
+</td>
+</table>
+
+
+1. Tell me about a time when you took on something significant outside your area of responsibility.  Why was it important?  What was the outcome? 
+2. Give me an example of a time when you didn't think you were going to meet the commitments you promised.  How did you identify the risk and communicate it to stakeholders?  What was the outcome?  
+3. Tell me about a time you made a hard decision to sacrifice short term gain for a longer term goal.  
+4. Give an example of when you saw a peer struggling and decided to step in and help.  What was the situation and what actions did you take?  What was the outcome? 
+5. What steps do you take to ensure projects you complete get transitioned effectively to new owners?  Give an example where you elected to re-engage on a project that you had already transitioned to someone else.  What was the situation and why did you feel it was important to re-engage? 
+6. How do you ensure your team stays connected to the company vision and the bigger picture?  Give an example of when you felt a team or individual goal was in conflict with the company vision.  What did you do?  (Manager) 
+7. Tell me about an initiative you undertook because you saw that it could benefit the whole company or your customers, but wasn’t within any group’s individual responsibility so nothing was being done.  (Manager) 
+
+**Build with empathy.** We do great work by understanding the success of our customers and developers, end users of their products, and each other. The most competitive products are accessible, inclusive, and avoid bias.
+
+**Customer centric:**  We start with the customer and work backwards. We work vigorously to earn and keep customer trust. We are customer and not competitor focused.
+
+<table style="width:100%">
+<tr>
+	<th><b>As a people manager do you… /As an individual contributor do you…</b></th>
+</tr>
+	<td>
+	<lu>
+	<li>Know and anticipate your customer’s needs and wants?</li>
+	<li>Honestly pursue customer feedback, not just solicit for compliments?</li>
+	<li>“Wow” your customers? </li>
+	<li>Know what would be better than what your customer is even imagining?</li>
+	<li>Ask, “Is what I’m working on helping my customer?”</li>
+	<li>Listen for what your customer wants, before/instead of telling them what they need?</li>
+</td>
+</table>
+
+
+1. Give me an example of a time you used customer feedback to drive improvement or innovation.  What was the situation and what action did you take?  
+2. Give me an example of your most difficult customer interaction and how you worked through it.  What was the outcome?  
+3. Tell me about a time a customer wanted one thing, but you felt they needed something else.  How did you approach the situation, what were your actions and what was the end result? 
+4. Tell me about a time when you went above and beyond the call of duty for a customer.  Why did you take the action you did? What was the outcome? 
+5. Most of us at one time or another have felt frustrated or impatient when dealing with customers. Can you tell us about a time when you felt this way and how you dealt with it?  When do you think it’s appropriate to push back or say no to an unreasonable customer request?  
+6. To try to meet the high expectations of our customers, we sometimes promise more than we can deliver.  Tell me about a time when you overcommitted yourself or your company.  How did you resolve the issue?  
+7. In your opinion, what is the most effective way to evaluate the quality of your product or service to your internal /external customer?  Give an example of a time when you used these measures to make a decision.  (Manager) 
+8. What changes have you implemented in your current department to meet the needs of your customers?  What has been the result?  (Manager) 
