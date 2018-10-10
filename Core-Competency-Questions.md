@@ -276,3 +276,35 @@ Questions for each core competency
 5. What, in your mind, characterizes a strong mentorship or learning environment?
 6. Tell me about a time when you identified a “blind spot” in your team's collective perspective. How did it impact your work? What was your approach to addressing it?
 7. Tell me about a situation in which you had to actively work to improve inclusion of underrepresented perspectives on your team. How did you ensure that these voices were heard and supported? 
+
+**Communicate with transparency.** Share context on why decisions are made. Talk directly, honestly, and constructively. Surface problems, ask for help, and talk about what you need to be successful. Create room for honesty without retaliation.
+
+**Be respectful and humble.** To everyone — always.  Be sincerely open-minded, genuinely listen, and willing to examine your strongest convictions with humility.
+
+<table style="width:100%">
+<tr>
+	<th><b>As a people manager do you…</b></th>
+	<th><b>As an individual contributor do you…</b></th>
+</tr>
+<td>Earn the trust and respect of the team and build positive working relationships by consistently making good decisions, keeping commitments, treating others and their ideas with respect, and adhering to high ethical standards?<lu> </td>
+<t/tr>
+<tr><td>
+<li>Provide an environment where team members have room to take smart risks and learn from mistakes while not losing sight of their accountability for results?</li>
+<li>Listen, communicate and delegate to help employees get the right things done?</li> </td>
+<td>
+<lu>
+<li>Do what you say you will do or appropriately reset expectations?</li>
+<li>Honor commitments made to other teams even if your own goals are in jeopardy?</li>
+</td>
+</tr>
+</table>
+
+
+1. Describe a time when you significantly contributed to improving morale and productivity on your team.  What were the underlying problems and their causes?  How did you prevent them from negatively impacting the team in the future?  
+2. Give an example of a time where you were not able to meet a commitment to a team member.  What was the commitment and what prevented you from meeting it?  What was the outcome and what did you learn from it? 
+3. Building trust can be difficult to achieve at times.  Tell me about how you have effectively built trusting working relationships with others on your team.  
+4. Describe a time when you needed the cooperation of a peer or peers who were resistant to what you were trying to do.  What did you do?   What was the outcome? 
+5. Tell me about a piece of direct feedback you recently gave to a colleague.  How did he or she respond?  How do you like to receive feedback from coworkers or managers?   
+6. Tell me about a time you had to communicate a big change in direction for which you anticipated people would have a lot of concerns.  How did you handle questions and/or resistance?  Were you able to get people comfortable with the change?  
+7. Tell me about a time your team’s goals were out of alignment with another team on which you relied to attain a key resource.  How did you work with the other team?  Were you able to achieve your goals?  (Manager) 
+
