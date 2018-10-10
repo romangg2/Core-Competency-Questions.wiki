@@ -308,3 +308,34 @@ Questions for each core competency
 6. Tell me about a time you had to communicate a big change in direction for which you anticipated people would have a lot of concerns.  How did you handle questions and/or resistance?  Were you able to get people comfortable with the change?  
 7. Tell me about a time your team’s goals were out of alignment with another team on which you relied to attain a key resource.  How did you work with the other team?  Were you able to achieve your goals?  (Manager) 
 
+**Embrace unknowns.** Be tough, because change is hard. Be courageous, because change is scary. Have vision, because change contains uncertainty.
+
+**Failure hurts. Grow from it.** Don’t delay failure, protect others from it, or hide it. Address it by helping people respond to and reflect on failures. Understand root causes, take action, and grow.
+
+<table style="width:100%">
+<tr>
+	<th><b>As a people manager do you…</b></th>
+	<th><b>As an individual contributor do you…</b></th>
+</tr>
+<tr><td><lu>
+<li>Use sound business judgment to make the right decisions quickly and achieve results, even in the absence of complete data?</li>
+<li>Question whether decisions are being made in the Company’s and customer’s best interest and change course when they are not?</li>
+</tr>
+<td><lu>
+<li>Actively seek out the best solutions, recognizing that great ideas often come from others? </li> </td>
+<td> <lu>
+<li>Recognize that your idea may not be as good as someone else’s and get on board with the best idea?</li> </td>
+</tr>
+</table>
+
+
+1. Tell me about a decision for which data and analysis weren’t sufficient to provide the right course and you had to rely on your judgment and instincts.  Give me two to three examples.  They don’t have to be big strategic decisions – could be big or small.  
+2. Tell me about a time you made a difficult decision and how you knew it was the right solution (probe on how they evaluated the options, if they received input, what data they reviewed, etc.) 
+3. Give me an example of when you have to make an important decision in the absence of good data because there just wasn’t any.  What was the situation and how did you arrive at your decision?  Did the decision turn out to be the correct one?  Why or why not? 
+4. Tell me about a time when you made a bad decision and the learning from the experience enabled you to make a good decision later. What did you learn that you were able to apply? 
+5. Tell me about a time when you have been faced with a challenge where the best way forward or strategy to adopt was not “clear cut” (i.e. there were a number of possible solutions).  How did you decide the best way forward?   
+6. Tell me about an error in judgment you made in the last year or two, what it was and the impact of it. 
+7. Tell me about a business model decision or key technology decision or other important strategic decision you had to make for which there was not enough data or benchmarks.  In the absence of all the data, what guided your choice and how did you make the call? (follow up with the alternatives considered and how/why they were ruled out in favor of the path taken, what was the risk mitigation strategy? Outcome?  Ask for another example and potentially a third until you are sure this is a pattern and not a one off).  (Manager) 
+8. What are the top strategic issues you’ve had to face in your current role?  What decisions did you end up making?  (Manager) 
+
+ 
