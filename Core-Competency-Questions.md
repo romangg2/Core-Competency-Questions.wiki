@@ -19,9 +19,9 @@ Questions for each core competency
  <tr>
  <td> - Stay closely connected to the details of projects/business, knowing when to get involved without micromanaging?
  
--Frequently “audit” by drilling down into projects/business, questioning and providing feedback, quickly assessing progress and risk, and hold employees accountable for results
-|
--Drill down on fuzzy information, refusing to accept generalizations or light-weight responses?</td>
+-Frequently “audit” by drilling down into projects/business, questioning and providing feedback, quickly assessing progress and risk, and hold employees accountable for results                          
+-Drill down on fuzzy information, refusing to accept generalizations or light-weight responses?
+</td>
 <td> - Have a firm grasp of the details of your work in order to deeply discuss it?
 
 -Frequently “audit” your work by checking accuracy, facts and assumptions?</td>
