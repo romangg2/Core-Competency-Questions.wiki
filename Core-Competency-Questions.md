@@ -286,7 +286,7 @@ Questions for each core competency
 	<th><b>As a people manager do you…</b></th>
 	<th><b>As an individual contributor do you…</b></th>
 </tr>
-<td>Earn the trust and respect of the team and build positive working relationships by consistently making good decisions, keeping commitments, treating others and their ideas with respect, and adhering to high ethical standards?<lu> </td>
+<td><lu><li>Earn the trust and respect of the team and build positive working relationships by consistently making good decisions, keeping commitments, treating others and their ideas with respect, and adhering to high ethical standards?</li> </td>
 <t/tr>
 <tr><td>
 <li>Provide an environment where team members have room to take smart risks and learn from mistakes while not losing sight of their accountability for results?</li>
