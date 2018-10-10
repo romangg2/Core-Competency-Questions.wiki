@@ -35,3 +35,45 @@ Questions for each core competency
  - Frequently “audit” your work by checking accuracy, facts and assumptions?</td>
 </tr>
 </table>
+
+
+1. Tell me about a time you were trying to understand a problem on your team and you had to go down several layers to figure it out.  Who did you talk with and what information proved most valuable?  How did you use that information to help solve the problem?  
+2. Tell me about a problem you had to solve that required in-depth thought and analysis?  How did you know you were focusing on the right things?  
+3. Tell me about a time when you linked two or more problems together and identified an underlying issue?  Were you able to find a solution?  
+4. Walk me through a big problem or issue in your organization that you helped to solve.  How did you become aware of it?  What information did you gather, what information was missing and how did you fill the gaps?  Did you do a post mortem analysis and if you did what did you learn?
+5. Can you tell me about a specific metric you have used to identify a need for a change in your department?  Did you create the metric or was it already available?  How did this and other information influence the change?  
+6. Give me a situation in which it took you asking why five times to get to the root cause. 
+7. As a manager, how do you stay connected to the details while focusing on the strategic, bigger picture issues?  Tell me about a time when you were too far removed from a project one of your employees was working on and you ended up missing a goal (Manager) 
+8. When your direct reports are presenting a plan or issue to you, how do you know if the underlying assumptions are the correct ones?  What actions do you take to validate assumptions or data?  (Manager)
+
+**Debate, decide, and commit.** Be informed, get feedback, and challenge assumptions. Once a decision is made, commit and execute together.
+
+<table style="width:100%">
+<tr>
+ <th><b>As a people manager do you… </th>
+ <th>As an individual contributor do you… </b></th>
+ </tr>
+ <td>
+
+ - Question rigorously, challenge assumptions and escalate issues up and across the “food chain” when you’re not satisfied, even if unpopular? 
+ - Stand up for what you believe is in the best interest of the company and our customers? </td>
+ </tr>
+ <tr>
+ <td>
+ 
+ - Openly demonstrate your support and commitment to decisions that have been made, even though you may not have originally agreed? </td>
+ <td>
+ 
+ - Get on board with decisions that have been made, even though you may not have originally agreed? </td>
+</table>
+
+
+1. Tell me about a time that you strongly disagreed with your manager on something you deemed to be very important to the business.  What was it about and how did you handle it? 
+2. Give me an example of when you took an unpopular stance in a meeting with peers and your leader and you were the outlier.  What was it, why did you feel strongly about it, and what did you do?  
+3. When do you decide to go along with the group decision even if you disagree?   Give me an example of a time you chose to acquiesce to the group even when you disagreed.  Would you make the same decision now?  
+4. Describe a time where you felt really strongly about something but ultimately lost the argument.  How hard did you press the issue?  What was your approach after you lost the argument? 
+5. Give an example when you submitted a good idea to your manager and he/she did not take action on it?   How did you handle it?  What was the end outcome? 
+6. Tell me about a time the business gained something because you persisted for a length of time.  Why were you so determined?  How did it turn out?  
+7. Provide an example of a time when you have had to make a difficult decision under pressure and then defend and justify it.  Was it the right decision?   
+8. Give an example of when you had to support a business initiative with which you didn’t necessarily agree.  How did you handle it?  (Manager) 
+9. Tell me about a time when you pushed back against a decision that negatively impacted your team.  What was the issue and how did it turn out? (Manager) 
