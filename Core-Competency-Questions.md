@@ -245,3 +245,34 @@ Questions for each core competency
 5. Tell me about someone that you hired that you thought was better than you in a number of areas.  How did you add value to that person?  (Manager) 
 6. Tell me about a time when you had a low performing individual on your team.  How did you deliver feedback to this person?  Did their performance improve or did they leave the organization?  (Manager) 
 7. Give me an example of someone who was promoted one or two levels up in the organization – not just because they were a star who would naturally rise, but due to your development/coaching efforts. (Manager)
+
+**Collective IQ.** We work as teams because individual perspectives are incomplete and individual input counts. A diversity of perspectives broaden the signal we can see, so listen actively to colleagues, customers, and surroundings.
+
+<table style="width:100">
+<tr>
+	<th><b>As a people manager do you…</b></th>
+	<th><b>As a individual contributor/people manager do you…</b></th>
+</tr>
+<td>
+<lu>
+<li>Think about diversity & inclusion? Do you view diversity as inherent in your role?</li>
+<li>Use your authority to ensure that underrepresented voices are heard?</li>
+</td>
+<td>
+<lu>
+<li>Have enough self-awareness to understand when you’re wrong and seek appropriate feedback?</li>
+<li>Challenge your assumptions about the world and what you believe in? Do you have a curious, growth mindset about diversity & inclusion?</li>
+<li>Possess EQ (emotional intelligence) or the ability to empathize with the struggles of others?</li>
+<li>Reflect on your own empathy, curiosity and are you openminded?</li>
+</td>
+</tr>
+</table>
+
+
+1. Tell me about a time you worked on a project where there were a lot of different perspectives and the occasional disagreement in approach and execution? How do you work through that?
+2. Tell me about a time when a broad range of perspectives and experiences improved your approach to solving a problem.
+3. Explain what you believe to be an effective strategy to introduce diversity to individuals who don’t yet have deep experience with diversity & inclusion work.
+4. Tell me about your experience pair programming or mentoring someone.
+5. What, in your mind, characterizes a strong mentorship or learning environment?
+6. Tell me about a time when you identified a “blind spot” in your team's collective perspective. How did it impact your work? What was your approach to addressing it?
+7. Tell me about a situation in which you had to actively work to improve inclusion of underrepresented perspectives on your team. How did you ensure that these voices were heard and supported? 
