@@ -176,3 +176,39 @@ Questions for each core competency
 6. To try to meet the high expectations of our customers, we sometimes promise more than we can deliver.  Tell me about a time when you overcommitted yourself or your company.  How did you resolve the issue?  
 7. In your opinion, what is the most effective way to evaluate the quality of your product or service to your internal /external customer?  Give an example of a time when you used these measures to make a decision.  (Manager) 
 8. What changes have you implemented in your current department to meet the needs of your customers?  What has been the result?  (Manager) 
+
+**Be scrappy and move fast.** We are limited by time and money. Optimize for both. Use process to increase our speed and results — not for its own sake. Be ruthless with your and others’ time. Hire yourself out of a job.
+
+**Deliver results.** We focus on outcomes, not just effort. Great things get done by bringing together creative, technically astute people in an environment for them to deliver.
+
+<table style="width:100%">
+<tr>
+	<th><b>As a people manager do you…</b></th>
+	<th><b>As an individual contributor do you…</b></th>
+</tr>
+<td>
+<lu>
+<li>Continually reinforce to yourself and the team who the customer is in order to execute and deliver the right results? </li>
+</td>
+<tr>
+<td>
+<lu>
+<li>Set and communicate smart team goals, expectations and priorities; help employees stay focused, yet nimble and adaptable to moving targets or when projects aren’t progressing in order to get things done?</li>
+<li>Help others remove barriers/roadblocks towards meeting team goals?</li>
+<li>Recognize and celebrate successes, while keeping the team focused on delivering the right results?</li> </td>
+<td>
+<lu>
+<li>Focus on the most important tasks, while adapting as needed to achieve results?</li>
+<li>Persevere through setbacks and overcome obstacles to deliver outstanding results?</li>
+</td>
+</tr> 
+</table>
+
+
+1. Tell me about a time you (and your team if Manager) were driving toward a goal and were more than halfway to the objective when you realized it may not be the best or right goal or may have unintended consequences.  What was the situation and what did you do?  [testing for achieving the right result versus driving goal for sake of goal achievement.  May want follow up questions to determine if the person was willing to take hit on goal attainment to achieve the right result and test long term versus short term thinking.] 
+2. Tell me about a goal that you set that took a long time to achieve or that you are still working towards.  How do you keep focused on the goal given the other priorities you have?
+3. Tell me about a time where you not only met a goal but considerably exceeded expectations.  How were you able to do it?  What challenges did you have to overcome? 
+4. Give me an example of a time when you were able to deliver an important project under a tight deadline.  What sacrifices did you have to make to meet the deadline?  How did they impact the final deliverables?  
+5. Tell me about a time you had significant, unanticipated obstacles to overcome in achieving a key goal.  Were you eventually successful?  
+6. How do you ensure you are focusing on the right deliverables when you have several competing priorities?  Tell me about a time when you did not effectively manage your projects and something fell through the cracks.  (Manager) 
+7. Give an example of a mission or goal you didn’t think was achievable.  What was it and how did you help your team try to achieve it.  Were you successful in the end? (Manager) 
