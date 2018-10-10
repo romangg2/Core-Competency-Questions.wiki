@@ -217,8 +217,8 @@ Questions for each core competency
 
 <table style="width:100%">
 <tr>
-	<th>**As a people manager do you…</th>
-	<th>As an individual contributor do you…**</th>
+	<th><b>As a people manager do you…</th>
+	<th>As an individual contributor do you…</b></th>
 </tr>
 <tr>
 	<td><lu><li>Take the interviewing process seriously by understanding the job and focusing on hiring people who we can learn from and who will raise the high performance bar?</li> </td>
