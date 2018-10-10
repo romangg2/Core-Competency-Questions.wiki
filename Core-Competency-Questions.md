@@ -34,3 +34,4 @@ Questions for each core competency
 
  - Frequently “audit” your work by checking accuracy, facts and assumptions?</td>
 </tr>
+</table>
